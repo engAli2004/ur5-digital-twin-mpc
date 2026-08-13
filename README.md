@@ -1,6 +1,8 @@
+
+
 # UR5 Pick-and-Place Digital Twin with Adaptive Neural Gravity Compensation
 
-**Ali Naserddine** | Mechanical Engineering | Saint Joseph University of Beirut
+**Ali Naserddine** | Mechanical Engineering | 
 
 A complete mechanical-digital-twin pipeline for a 6-DOF UR5 collaborative robot, 
 built from scratch in ROS 2 Humble. Features analytical kinematics, workspace 
@@ -24,6 +26,17 @@ Then I added a neural network that adapts the gravity model in real time when
 the payload is unknown.
 
 ---
+
+
+
+https://github.com/user-attachments/assets/d23c77f8-c6bd-4ad4-850f-86d2b388bb4f
+
+
+
+
+
+
+
 
 ## Mechanical Engineering Highlights
 
