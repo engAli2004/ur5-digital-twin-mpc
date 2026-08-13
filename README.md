@@ -50,5 +50,4 @@ the payload is unknown.
 
 ---
 
-## System Architecture
 
