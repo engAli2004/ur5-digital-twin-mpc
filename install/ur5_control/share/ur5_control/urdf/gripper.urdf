@@ -1,0 +1,104 @@
+<?xml version="1.0"?>
+<!-- 
+  Custom Parallel-Jaw Gripper for UR5
+  Mechanical Design: 2-finger, prismatic actuation
+  Material: PLA+CF (3D printed)
+  Max payload: 3 kg with FoS = 2.5
+-->
+<robot name="ur5_gripper">
+
+  <!-- Gripper base (mounts to UR5 tool0) -->
+  <link name="gripper_base">
+    <visual>
+      <geometry>
+        <box size="0.04 0.06 0.02"/>
+      </geometry>
+      <material name="gripper_grey">
+        <color rgba="0.5 0.5 0.5 1"/>
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="0.04 0.06 0.02"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.15"/>
+      <inertia ixx="0.0001" ixy="0" ixz="0" 
+               iyy="0.0001" iyz="0" 
+               izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <!-- Left finger -->
+  <link name="finger_left">
+    <visual>
+      <geometry>
+        <box size="0.008 0.015 0.08"/>
+      </geometry>
+      <material name="finger_blue">
+        <color rgba="0.2 0.4 0.8 1"/>
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="0.008 0.015 0.08"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.02"/>
+      <inertia ixx="0.00001" ixy="0" ixz="0" 
+               iyy="0.00001" iyz="0" 
+               izz="0.000001"/>
+    </inertial>
+  </link>
+
+  <!-- Right finger -->
+  <link name="finger_right">
+    <visual>
+      <geometry>
+        <box size="0.008 0.015 0.08"/>
+      </geometry>
+      <material name="finger_blue">
+        <color rgba="0.2 0.4 0.8 1"/>
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <box size="0.008 0.015 0.08"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.02"/>
+      <inertia ixx="0.00001" ixy="0" ixz="0" 
+               iyy="0.00001" iyz="0" 
+               izz="0.000001"/>
+    </inertial>
+  </link>
+
+  <!-- Fixed joint: gripper_base to UR5 tool0 -->
+  <joint name="gripper_mount" type="fixed">
+    <parent link="tool0"/>
+    <child link="gripper_base"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <!-- Prismatic joint: left finger -->
+  <joint name="finger_left_joint" type="prismatic">
+    <parent link="gripper_base"/>
+    <child link="finger_left"/>
+    <origin xyz="0 0.015 0.01" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="0.0" upper="0.03" effort="10" velocity="0.1"/>
+  </joint>
+
+  <!-- Prismatic joint: right finger (mimics left) -->
+  <joint name="finger_right_joint" type="prismatic">
+    <parent link="gripper_base"/>
+    <child link="finger_right"/>
+    <origin xyz="0 -0.015 0.01" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit lower="0.0" upper="0.03" effort="10" velocity="0.1"/>
+  </joint>
+
+</robot>
