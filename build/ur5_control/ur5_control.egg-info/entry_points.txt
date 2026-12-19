@@ -1,8 +1,0 @@
-[console_scripts]
-mission_manager = ur5_control.mission_node:main
-mpc_controller = ur5_control.mpc_node:main
-neural_estimator = ur5_control.neural_node:main
-telemetry_bridge = ur5_control.telemetry_node:main
-trajectory_planner = ur5_control.planner_node:main
-trajectory_playback = ur5_control.playback_node:main
-

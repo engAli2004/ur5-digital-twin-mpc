@@ -38,7 +38,7 @@ class TinyMLP:
     
     def backward(self, x, y_true):
         x = x.flatten()
-        y_true = float(y_true)
+        y_true = float(np.ravel(y_true)[0])
         
         # Output gradient
         dz3 = np.array([self.z3[0] - y_true])
@@ -73,7 +73,7 @@ class TinyMLP:
             total_loss = 0
             for i in range(len(X)):
                 pred = self.forward(X[i])
-                loss = (pred - float(y[i])) ** 2
+                loss = (pred - float(np.ravel(y[i])[0])) ** 2
                 total_loss += loss
                 self.backward(X[i], y[i])
             losses.append(total_loss / len(X))
