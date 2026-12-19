@@ -1,7 +1,7 @@
 """
 Foxglove Telemetry Bridge Node
 Digital twin visualization for UR5
-Ali Naserddine - Mechanical Engineering
+Ali Nasser Aldine - Mechanical Engineering
 """
 
 import rclpy

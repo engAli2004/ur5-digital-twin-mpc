@@ -18,7 +18,7 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='Ali Naserddine',
+    maintainer='Ali Nasser Aldine',
     maintainer_email='eng.naserddine2004@gmail.com',
     description='UR5 Digital Twin with MPC and Neural Gravity Compensation',
     license='MIT',

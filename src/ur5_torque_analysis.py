@@ -1,7 +1,7 @@
 """
 UR5 Static Torque Analysis
 Gravity + Payload loading with joint limit validation
-Ali Naserddine - Mechanical Engineering
+Ali Nasser Aldine - Mechanical Engineering
 """
 
 import numpy as np

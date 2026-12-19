@@ -1,7 +1,7 @@
 """
 UR5 Numerical Inverse Kinematics
 Damped Least Squares (Levenberg-Marquardt) method
-Ali Naserddine - Mechanical Engineering
+Ali Nasser Aldine - Mechanical Engineering
 """
 
 import numpy as np

@@ -1,6 +1,6 @@
 """
 UR5 Forward Kinematics - Implemented from scratch using DH convention
-Ali Naserddine - Mechanical Engineering
+Ali Nasser Aldine - Mechanical Engineering
 """
 
 import numpy as np

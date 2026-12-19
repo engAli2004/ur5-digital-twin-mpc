@@ -1,7 +1,7 @@
 """
 Neural Gravity Estimator Node
 Tiny MLP from scratch in NumPy - fixed backprop
-Ali Naserddine - Mechanical Engineering + AI
+Ali Nasser Aldine - Mechanical Engineering + AI
 """
 
 import rclpy

@@ -1,6 +1,6 @@
 """
 Master Launch File: UR5 Digital Twin
-Ali Naserddine - Mechanical Engineering
+Ali Nasser Aldine - Mechanical Engineering
 """
 
 from launch import LaunchDescription

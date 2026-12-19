@@ -3,7 +3,7 @@
   <name>ur5_control</name>
   <version>0.0.1</version>
   <description>UR5 Digital Twin with MPC and Neural Gravity Compensation</description>
-  <maintainer email="eng.naserddine2004@gmail.com">Ali Naserddine</maintainer>
+  <maintainer email="eng.naserddine2004@gmail.com">Ali Nasser Aldine</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>ament_python</buildtool_depend>

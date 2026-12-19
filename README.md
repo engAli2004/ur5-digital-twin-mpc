@@ -1,7 +1,7 @@
 # UR5 Pick-and-Place Digital Twin
 **ROS 2 Humble · Python/NumPy · RViz · Foxglove**
 
-**Ali Naserddine** · Mechanical Engineering (Mechatronics), USJ-ESIB
+**Ali Nasser Aldine** · Mechanical Engineering (Mechatronics), USJ-ESIB
 
 A kinematic digital twin of a 6-DOF UR5 arm, built from scratch: forward and inverse kinematics, workspace and singularity analysis, a static torque check, a minimum-snap pick-and-place trajectory, a PD + gravity-compensation joint controller and a small NumPy neural network for payload estimation. The trajectory is replayed in RViz and logged for Foxglove.
 

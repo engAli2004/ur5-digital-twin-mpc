@@ -1,7 +1,7 @@
 """
 UR5 Mission Manager Node
 State machine for pick-and-place
-Ali Naserddine - Mechanical Engineering
+Ali Nasser Aldine - Mechanical Engineering
 """
 
 import rclpy

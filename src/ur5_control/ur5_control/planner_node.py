@@ -1,7 +1,7 @@
 """
 UR5 Trajectory Planner Node
 Minimum-snap quintic splines in joint space
-Ali Naserddine - Mechanical Engineering
+Ali Nasser Aldine - Mechanical Engineering
 """
 
 import rclpy

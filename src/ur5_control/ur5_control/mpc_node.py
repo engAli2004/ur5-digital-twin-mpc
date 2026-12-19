@@ -1,7 +1,7 @@
 """
 UR5 Joint-Space MPC Node
 Simplified MPC for trajectory tracking
-Ali Naserddine - Mechanical Engineering
+Ali Nasser Aldine - Mechanical Engineering
 """
 
 import rclpy

@@ -1,7 +1,7 @@
 """
 UR5 Trajectory Playback Node
 Reads JointTrajectory and publishes JointState for RViz
-Ali Naserddine - Mechanical Engineering
+Ali Nasser Aldine - Mechanical Engineering
 """
 
 import rclpy
